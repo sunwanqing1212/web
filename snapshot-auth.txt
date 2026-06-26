@@ -1,0 +1,10 @@
+uid=4_0 RootWebArea "随心记" url="http://localhost:5174/"
+  uid=4_1 banner
+    uid=4_2 heading "随心记" level="1"
+    uid=4_3 StaticText "记录生活点滴"
+  uid=4_4 form
+    uid=4_5 heading "欢迎" level="2"
+    uid=4_6 StaticText "新用户自动注册，老用户自动登录"
+    uid=4_7 textbox "用户名"
+    uid=4_8 textbox "密码"
+    uid=4_9 button "进入随心记" disableable disabled
